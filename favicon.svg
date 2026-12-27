@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="325 -92 550 550">
+  <title>TWD</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.15" y2="1"><stop stop-color="#fff4a6"/><stop offset=".25" stop-color="#ffd84a"/><stop offset=".58" stop-color="#f59b08"/><stop offset="1" stop-color="#a94d05"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#e8edf7"/><stop offset="1" stop-color="#aebbd0"/></linearGradient>
+    <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#18284b"/><stop offset="1" stop-color="#070d20"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-30%" width="140%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="9"/><feComponentTransfer><feFuncA type="linear" slope=".7"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <!-- crown -->
+  <g filter="url(#shadow)" stroke="#111a31" stroke-width="13" stroke-linejoin="round">
+    <path d="M430 120 L395 42 L493 83 L600 10 L707 83 L805 42 L770 120 Q600 153 430 120Z" fill="url(#gold)"/>
+    <path d="M430 117 Q600 148 770 117 L770 139 Q600 171 430 139Z" fill="#e98b08" stroke="#111a31" stroke-width="10"/>
+    <path d="M600 42 L617 70 L600 92 L583 70Z" fill="#27a9ff" stroke="#07508d" stroke-width="5"/>
+  </g>
+  <!-- monogram -->
+  <g filter="url(#shadow)" paint-order="stroke fill">
+    <path d="M436.9 188.8V326H402.6V188.8H349.7V162.3H489.9V188.8ZM662.5 326H621.9L599.7 231.3Q595.6 214.6 592.8 196.3Q590 211.5 588.3 219.5Q586.5 227.5 563.5 326H522.9L480.7 162.3H515.4L539.1 268L544.5 293.6Q547.7 277.4 550.8 262.7Q553.9 248 574 162.3H612.3L633 249.4Q635.5 259.2 641.3 293.6L644.2 280.1L650.3 253.4L670.1 162.3H704.8ZM855 242.9Q855 268.2 845 287.1Q835.1 306 816.9 316Q798.7 326 775.2 326H709V162.3H768.3Q809.6 162.3 832.3 183.1Q855 204 855 242.9ZM820.4 242.9Q820.4 216.5 806.7 202.6Q793 188.8 767.6 188.8H743.3V299.5H772.3Q794.4 299.5 807.4 284.3Q820.4 269.1 820.4 242.9Z" fill="url(#silver)" stroke="#080f23" stroke-width="38" stroke-linejoin="round"/>
+    <path d="M436.9 188.8V326H402.6V188.8H349.7V162.3H489.9V188.8ZM662.5 326H621.9L599.7 231.3Q595.6 214.6 592.8 196.3Q590 211.5 588.3 219.5Q586.5 227.5 563.5 326H522.9L480.7 162.3H515.4L539.1 268L544.5 293.6Q547.7 277.4 550.8 262.7Q553.9 248 574 162.3H612.3L633 249.4Q635.5 259.2 641.3 293.6L644.2 280.1L650.3 253.4L670.1 162.3H704.8ZM855 242.9Q855 268.2 845 287.1Q835.1 306 816.9 316Q798.7 326 775.2 326H709V162.3H768.3Q809.6 162.3 832.3 183.1Q855 204 855 242.9ZM820.4 242.9Q820.4 216.5 806.7 202.6Q793 188.8 767.6 188.8H743.3V299.5H772.3Q794.4 299.5 807.4 284.3Q820.4 269.1 820.4 242.9Z" fill="url(#silver)" stroke="url(#gold)" stroke-width="17" stroke-linejoin="round"/>
+  </g>
+</svg>
