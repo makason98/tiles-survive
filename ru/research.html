@@ -496,6 +496,24 @@
                                 <td data-stat data-label="Дата добавления" class="px-4 py-3 text-gray-600 align-middle whitespace-nowrap">29.12.2026</td>
 
                                                             </tr>
+                                                                                <tr x-data="{ key: 'person-27', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">19</td>
+
+                                <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
+                                    <span x-show="!editing">Magicccc</span>
+                                                                    </td>
+
+                                <td data-stat data-label="Дни при запросе" class="px-4 py-3 align-middle break-words">
+                                    <span x-show="!editing">32</span>
+                                                                    </td>
+
+                                <td data-wide data-label="Комментарий" class="px-4 py-3 text-gray-600 align-middle break-words" x-bind:class="{ 'comment-empty': !editing && false }">
+                                    <span x-show="!editing" class="whitespace-pre-line">—</span>
+                                                                    </td>
+
+                                <td data-stat data-label="Дата добавления" class="px-4 py-3 text-gray-600 align-middle whitespace-nowrap">30.12.2026</td>
+
+                                                            </tr>
                                             </tbody>
                 </table>
             </div>
