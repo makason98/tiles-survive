@@ -128,32 +128,6 @@
                                 <td data-index class="px-4 py-3 text-gray-500 align-middle">1</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
-                                    Den
-                                </td>
-
-                                <td data-stat data-label="Дни при добавлении" class="px-4 py-3 align-middle">
-                                    <span x-show="!editing">31</span>
-                                                                    </td>
-
-                                <td data-stat data-label="Баффы" class="px-4 py-3 align-middle">
-                                    <span x-show="!editing">—</span>
-                                                                    </td>
-
-                                <td data-stat data-label="Осталось дней" class="px-4 py-3 align-middle">
-                                    <span x-show="!editing">—</span>
-                                                                    </td>
-
-                                <td data-wide data-label="Комментарий" class="px-4 py-3 text-gray-600 align-middle break-words" x-bind:class="{ 'comment-empty': !editing && false }">
-                                    <span x-show="!editing" class="whitespace-pre-line">—</span>
-                                                                    </td>
-
-                                <td data-stat data-label="Дата добавления" class="px-4 py-3 text-gray-600 align-middle whitespace-nowrap">30.12.2026</td>
-
-                                                            </tr>
-                                                                                <tr  x-data="{ editing: false }"  x-bind:class="{ 'bg-indigo-50 is-editing': editing, 'bg-emerald-100/60 is-active': !editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">2</td>
-
-                                <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     ros
                                 </td>
 
@@ -177,7 +151,7 @@
 
                                                             </tr>
                                                                                 <tr  x-data="{ editing: false }"  x-bind:class="{ 'bg-indigo-50 is-editing': editing, 'bg-emerald-100/60 is-active': !editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">3</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">2</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     Босс качалки
@@ -203,7 +177,7 @@
 
                                                             </tr>
                                                                                 <tr  x-data="{ editing: false }"  x-bind:class="{ 'bg-indigo-50 is-editing': editing, 'bg-emerald-100/60 is-active': !editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">4</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">3</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     Bang_Zul
@@ -229,7 +203,7 @@
 
                                                             </tr>
                                                                                 <tr  x-data="{ editing: false }"  x-bind:class="{ 'bg-indigo-50 is-editing': editing, 'bg-emerald-100/60 is-active': !editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">5</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">4</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     navIZna
@@ -621,6 +595,24 @@
                                                                     </td>
 
                                 <td data-stat data-label="Дата добавления" class="px-4 py-3 text-gray-600 align-middle whitespace-nowrap">30.12.2026</td>
+
+                                                            </tr>
+                                                                                <tr x-data="{ key: 'person-33', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">19</td>
+
+                                <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
+                                    <span x-show="!editing">EG modo</span>
+                                                                    </td>
+
+                                <td data-stat data-label="Дни при запросе" class="px-4 py-3 align-middle break-words">
+                                    <span x-show="!editing">100</span>
+                                                                    </td>
+
+                                <td data-wide data-label="Комментарий" class="px-4 py-3 text-gray-600 align-middle break-words" x-bind:class="{ 'comment-empty': !editing && false }">
+                                    <span x-show="!editing" class="whitespace-pre-line">—</span>
+                                                                    </td>
+
+                                <td data-stat data-label="Дата добавления" class="px-4 py-3 text-gray-600 align-middle whitespace-nowrap">31.12.2026</td>
 
                                                             </tr>
                                             </tbody>
