@@ -228,6 +228,32 @@
                                 <td data-stat data-label="Дата добавления" class="px-4 py-3 text-gray-600 align-middle whitespace-nowrap">30.12.2026</td>
 
                                                             </tr>
+                                                                                <tr  x-data="{ editing: false }"  x-bind:class="{ 'bg-indigo-50 is-editing': editing, 'bg-emerald-100/60 is-active': !editing }">
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">5</td>
+
+                                <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
+                                    Annkor
+                                </td>
+
+                                <td data-stat data-label="Дни при добавлении" class="px-4 py-3 align-middle">
+                                    <span x-show="!editing">120</span>
+                                                                    </td>
+
+                                <td data-stat data-label="Баффы" class="px-4 py-3 align-middle">
+                                    <span x-show="!editing">—</span>
+                                                                    </td>
+
+                                <td data-stat data-label="Осталось дней" class="px-4 py-3 align-middle">
+                                    <span x-show="!editing">—</span>
+                                                                    </td>
+
+                                <td data-wide data-label="Комментарий" class="px-4 py-3 text-gray-600 align-middle break-words" x-bind:class="{ 'comment-empty': !editing && false }">
+                                    <span x-show="!editing" class="whitespace-pre-line">—</span>
+                                                                    </td>
+
+                                <td data-stat data-label="Дата добавления" class="px-4 py-3 text-gray-600 align-middle whitespace-nowrap">31.12.2026</td>
+
+                                                            </tr>
                                             </tbody>
                 </table>
             </div>
@@ -273,26 +299,8 @@
                                                     </tr>
                     </thead>
                     <tbody class="divide-y divide-gray-200 bg-white">
-                                                                                <tr x-data="{ key: 'person-9', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">1</td>
-
-                                <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
-                                    <span x-show="!editing">Annkor</span>
-                                                                    </td>
-
-                                <td data-stat data-label="Дни при запросе" class="px-4 py-3 align-middle break-words">
-                                    <span x-show="!editing">120</span>
-                                                                    </td>
-
-                                <td data-wide data-label="Комментарий" class="px-4 py-3 text-gray-600 align-middle break-words" x-bind:class="{ 'comment-empty': !editing && false }">
-                                    <span x-show="!editing" class="whitespace-pre-line">—</span>
-                                                                    </td>
-
-                                <td data-stat data-label="Дата добавления" class="px-4 py-3 text-gray-600 align-middle whitespace-nowrap">28.12.2026</td>
-
-                                                            </tr>
                                                                                 <tr x-data="{ key: 'person-10', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">2</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">1</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">p0n4i</span>
@@ -310,7 +318,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-11', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">3</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">2</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">ValGorkiy</span>
@@ -328,7 +336,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-12', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">4</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">3</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Fox777</span>
@@ -346,7 +354,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-13', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">5</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">4</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">FanixRock</span>
@@ -364,7 +372,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-14', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">6</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">5</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Valkyrie</span>
@@ -382,7 +390,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-15', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">7</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">6</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">whoami</span>
@@ -400,7 +408,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-16', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">8</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">7</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Ядовитаᴿ</span>
@@ -418,7 +426,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-17', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">9</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">8</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">*_*Lêvyshka*_*</span>
@@ -436,7 +444,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-20', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">10</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">9</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Chilly</span>
@@ -454,7 +462,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-21', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">11</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">10</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Athena.</span>
@@ -472,7 +480,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-22', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">12</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">11</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Иван К</span>
@@ -490,7 +498,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-24', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">13</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">12</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Мила</span>
@@ -508,7 +516,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-27', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">14</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">13</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Magicccc</span>
@@ -526,7 +534,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-28', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">15</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">14</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Ана 4а</span>
@@ -544,7 +552,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-29', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">16</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">15</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Koalaty</span>
@@ -562,7 +570,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-30', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">17</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">16</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">OUNCE</span>
@@ -580,7 +588,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-31', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">18</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">17</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">Milfa007</span>
@@ -598,7 +606,7 @@
 
                                                             </tr>
                                                                                 <tr x-data="{ key: 'person-33', editing: false }" x-init="editing && $store.editor.claim(key)" x-bind:class="{ 'bg-indigo-50 is-editing': editing }">
-                                <td data-index class="px-4 py-3 text-gray-500 align-middle">19</td>
+                                <td data-index class="px-4 py-3 text-gray-500 align-middle">18</td>
 
                                 <td data-title class="px-4 py-3 font-medium text-gray-900 align-middle break-words">
                                     <span x-show="!editing">EG modo</span>
